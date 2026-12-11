@@ -37,7 +37,7 @@ In this game, you control a robot that needs to collect falling coins while avoi
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   gh repo clone MDavtalab/Coin-Rain-Game
    ```
 
 2. Install Pygame:
